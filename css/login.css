@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+    --border-color: #dcdcdc;
+    --primary: #4a6cf7;
+    --bg-light: #f7f7f7;
+    --text-dark: #333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    background-color: #ffffff;
+}
+
+/* =======================
+   LEFT CAROUSEL
+======================= */
+.carousel_section {
+    width: 50%;
+}
+
+.carousel-image {
+    height: 100vh;
+    object-fit: cover;
+}
+
+/* =======================
+   RIGHT AUTH SECTION
+======================= */
+section {
+    width: 50%;
+    height: 100%;
+    background-color: var(--bg-light);
+}
+
+.logo {
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.logo .bluebirdlogo {
+    height: 40px;
+}
+
+.logo p {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.auth_container {
+    height: calc(100% - 100px);
+    margin: 30px;
+}
+
+/* =======================
+   LOGIN / SIGNUP
+======================= */
+#Log_in,
+#sign_up {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h2 {
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+/* =======================
+   ROLE BUTTON
+======================= */
+.role_btn {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.role_btn .btns {
+    width: 160px;
+    height: 40px;
+    border-radius: 6px;
+    background-color: #eaeaea;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 500;
+    color: #444;
+    border: 1px solid var(--border-color);
+}
+
+.role_btn .btns.active {
+    background-color: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+}
+
+/* =======================
+   FORM
+======================= */
+.authsection {
+    width: 70%;
+    margin-top: 10px;
+    display: none;
+    text-align: center;
+}
+
+.authsection.active {
+    display: block;
+}
+
+.form-floating {
+    margin: 12px 0;
+}
+
+.form-control {
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+}
+
+/* =======================
+   BUTTON
+======================= */
+.auth_btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: none;
+    background-color: var(--primary);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.auth_btn:hover {
+    opacity: 0.9;
+}
+
+/* =======================
+   FOOTER
+======================= */
+.footer_line {
+    margin-top: 15px;
+}
+
+.page_move_btn {
+    color: var(--primary);
+    cursor: pointer;
+}
+
+.page_move_btn:hover {
+    text-decoration: underline;
+}
+
+/* =======================
+   SIGN UP
+======================= */
+#sign_up {
+    display: none;
+}
+
+.user_signup {
+    width: 70%;
+    text-align: center;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+@media (max-width: 768px) {
+    .carousel_section {
+        display: none;
+    }
+
+    section {
+        width: 100%;
+    }
+
+    .auth_container {
+        margin: 15px;
+    }
+
+    .authsection,
+    .user_signup {
+        width: 100%;
+    }
+}
